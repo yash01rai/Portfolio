@@ -12,7 +12,7 @@ const EXPERIENCE = [
     color: "#4E85BF",
     logo: "L",
     tagline: "Interior design & home renovation platform",
-    highlights: ["~82% production regression reduction", "₹11.6 Cr business value unlocked", "+70% feature delivery velocity"],
+    highlights: ["~82% production regression reduction", "₹11.6 Cr business value unlocked", "~70% feature delivery velocity"],
     skills: ["React", "Module Federation", "MFEs", "LLMs", "TypeScript"],
     bullets: [
       "Re-architected core UI modules across shared frontend platform",
@@ -30,7 +30,7 @@ const EXPERIENCE = [
     color: "#89AACC",
     logo: "A",
     tagline: "AI-powered enterprise workflow platform",
-    highlights: ["-50% feature dev time", "+40% operational efficiency", "+30% app responsiveness"],
+    highlights: ["-50% feature dev time", "LLM workflow automation", "Type-safe component libraries"],
     skills: ["React", "TypeScript", "Tailwind", "OpenAI APIs", "Node.js"],
     bullets: [
       "Architected reusable type-safe UI component libraries",
@@ -47,7 +47,7 @@ const EXPERIENCE = [
     color: "#7A9EBB",
     logo: "S",
     tagline: "Freelance talent marketplace",
-    highlights: ["+79% user adoption", "-900ms API latency", "+91% login success"],
+    highlights: ["-900ms API latency", "-47% deployment time", "OAuth 2.0 + JWT auth"],
     skills: ["React", "Node.js", "WebSockets", "OAuth 2.0", "AWS Amplify"],
     bullets: [
       "Built scalable marketplace features with React and REST APIs",
