@@ -6,9 +6,9 @@ const EXPERIENCE = [
   {
     role: "Software Development Engineer 2",
     company: "Livspace",
-    period: "Jan 2025 – Present",
+    period: "Jan 2025 – Mar 2026",
     location: "Bengaluru",
-    current: true,
+    current: false,
     color: "#4E85BF",
     logo: "L",
     tagline: "Interior design & home renovation platform",

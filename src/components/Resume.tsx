@@ -36,7 +36,7 @@ export default function Resume() {
               <h3 className="text-3xl font-display italic text-text-primary mb-1">
                 Yash Rai
               </h3>
-              <p className="text-[13px] text-muted">Frontend Engineer · SDE 2 @ Livspace</p>
+              <p className="text-[13px] text-muted">Frontend Engineer · React, TypeScript, Micro-Frontends, Applied AI</p>
               <div className="flex gap-2.5 mt-3 flex-wrap justify-center md:justify-start">
                 {["Bengaluru, IN", "yashhr01@gmail.com", "LinkedIn"].map((c, i) => (
                   <span
